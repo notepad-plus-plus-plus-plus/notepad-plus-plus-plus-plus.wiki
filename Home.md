@@ -13,7 +13,7 @@ There is no stable release yet. Development builds are published as prereleases 
 | Editor window with line numbers and syntax highlighting | Available |
 | Document loading, encodings, line endings (library core) | Implemented, not yet wired into the app |
 | Find in Files engine (library core) | Implemented, not yet wired into the app |
-| Settings persistence (library core) | Implemented, not yet wired into the app |
+| Settings persistence (library core) | Planned (design skeleton only) |
 | Tabs, sessions, file dialogs, menus | Planned |
 | Linux and macOS builds | Planned |
 

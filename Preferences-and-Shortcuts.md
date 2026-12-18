@@ -1,6 +1,6 @@
 # Preferences and shortcuts
 
-**Status: settings engine implemented, interface planned.** The `npp-settings` crate implements typed preferences with TOML persistence, sensible defaults, safe atomic writes, recovery from malformed configuration files, and schema versioning with migrations. It is tested. The application has no settings dialog yet, so there is nothing to configure as a user today.
+**Status: planned.** The settings engine is not implemented yet; the `npp-settings` crate currently contains the design skeleton only. Nothing described below exists in a build you can download, and this page will change status only after the implementation lands and its tests pass.
 
 ## Planned behaviour
 
@@ -8,6 +8,10 @@
 - Configurable keyboard shortcuts with a defaults file.
 - Separation of persistent preferences (documented here) from transient UI state (window geometry, session).
 - Crash-safe persistence: a damaged configuration file is preserved for diagnosis and replaced with defaults instead of crashing or being silently overwritten.
+
+## Design, not implementation
+
+The list above is the target design for the `npp-settings` crate, written down so the behaviour is agreed on before it is built. Treat it as a plan, not a feature list.
 
 Credentials and tokens will never be stored in settings files.
 
