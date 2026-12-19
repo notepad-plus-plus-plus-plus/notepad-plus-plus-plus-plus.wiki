@@ -23,6 +23,8 @@ There is no stable release yet. Development builds are published as prereleases 
 
 ## Pages
 
+See also the [feature checklist](https://github.com/notepad-plus-plus-plus-plus/notepad-plus-plus-plus-plus#feature-checklist) in the README: the full Notepad++ feature inventory and where Notepad++++ stands on each item.
+
 - [Installation and first launch](Installation-and-First-Launch)
 - [Working with files](Working-with-Files)
 - [Editing and navigation](Editing-and-Navigation)
