@@ -11,10 +11,12 @@ There is no stable release yet. Development builds are published as prereleases 
 | Area | Status |
 | --- | --- |
 | Editor window with line numbers and syntax highlighting | Available |
-| Document loading, encodings, line endings (library core) | Implemented, not yet wired into the app |
+| Creating, opening, and saving files (File menu, Ctrl+N/O/S, atomic save) | Available (in-app path prompt; no native dialogs yet) |
+| Recent files and last-session restore | Available (stored in `session.toml`) |
+| Settings applied at startup, View-menu toggles persist | Available (no dialog yet) |
+| Syntax highlighting for common file types | Wired; pending verification on Windows builds |
 | Find in Files engine (library core) | Implemented, not yet wired into the app |
-| Settings file read at startup (line numbers, word wrap) | Available (no dialog yet) |
-| Tabs, sessions, file dialogs, menus | Planned |
+| Tabs | Planned |
 | Linux and macOS builds | Planned |
 
 "Available" means you can use it in the current development build. "Implemented, not yet wired into the app" means the library code exists and is tested, but the interface does not expose it yet. Nothing is claimed to work before it is verified.

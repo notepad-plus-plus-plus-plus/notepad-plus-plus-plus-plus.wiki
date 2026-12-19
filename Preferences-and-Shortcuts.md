@@ -1,6 +1,6 @@
 # Preferences and shortcuts
 
-**Status: settings file in use, dialog planned.** The application reads `settings.toml` at startup and applies what the editor currently exposes: the line-number gutter and word wrap. Everything else in the typed preference model is stored and validated but has no visible effect yet, because the GPUI Kit editor in use exposes no public API for font, tab width, or theme settings in the resolved version. There is no preferences dialog yet; until one exists, editing the file by hand is the only way to change these values.
+**Status: settings file in use, dialog planned.** The application reads `settings.toml` at startup and applies what the editor currently exposes: the line-number gutter and word wrap. The View menu can toggle either at runtime, and the choice is written back to the settings file atomically. Everything else in the typed preference model is stored and validated but has no visible effect yet, because the GPUI Kit editor in use exposes no public API for font, tab width, or theme settings in the resolved version. There is no preferences dialog yet; until one exists, editing the file by hand is the only way to change these values.
 
 ## Settings file
 
@@ -16,7 +16,7 @@
 | `editor.show_line_numbers` | Shows or hides the line-number gutter |
 | `editor.word_wrap` | Wraps long lines at the window edge |
 
-All other stored preferences (font family and size, tab width, theme, search defaults, session settings) are validated and persisted but not yet consumed by the editor.
+Recent files and the last-session snapshot are kept in a separate `session.toml` with the same atomic-write and recovery rules; see [Working with files](Working-with-Files). All other stored preferences (font family and size, tab width, theme, search defaults) are validated and persisted but not yet consumed by the editor.
 
 ## Planned behaviour
 
