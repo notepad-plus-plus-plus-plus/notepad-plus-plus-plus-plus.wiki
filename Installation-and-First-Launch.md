@@ -17,3 +17,5 @@ See [Building from source](Building-from-Source). It needs the standard Rust too
 ## First launch
 
 The application opens a single editor window with a line-numbered editing area. Type in it; that is the current feature set. There is no menu bar, no file dialog and no tab strip yet, so nothing can get in your way.
+
+If a settings file from an earlier run exists, the line-number and word-wrap choices are restored at startup; a first run has no file, so the defaults apply. See [Preferences and shortcuts](Preferences-and-Shortcuts).
