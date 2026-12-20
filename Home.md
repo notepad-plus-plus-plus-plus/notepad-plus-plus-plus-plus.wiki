@@ -10,13 +10,15 @@ There is no stable release yet. Development builds are published as prereleases 
 
 | Area | Status |
 | --- | --- |
-| Editor window with line numbers and syntax highlighting | Available |
+| Editor window with line numbers, zoom, whitespace glyphs | Available |
+| Multi-tab documents (one editor state per tab, modified markers) | Available |
 | Creating, opening, and saving files (File menu, Ctrl+N/O/S, atomic save) | Available (in-app path prompt; no native dialogs yet) |
-| Recent files and last-session restore | Available (stored in `session.toml`) |
-| Settings applied at startup, View-menu toggles persist | Available (no dialog yet) |
-| Syntax highlighting for common file types | Wired; pending verification on Windows builds |
-| Find in Files engine (library core) | Implemented, not yet wired into the app |
-| Tabs | Planned |
+| Save All, Close All, Close All But This | Available |
+| Recent files and last-session restore (every open tab) | Available (stored in `session.toml`) |
+| Editing commands: line operations, case conversion, sorting, blank operations, indent, tab/space conversion, Column Editor, comment toggle | Available |
+| Search panel, Replace All, Count All, Mark All, Style All Occurrences, Highlight Occurrences, bookmarks, Go to Line, brace matching | Available |
+| Language menu and comment tokens for the shipped languages | Available |
+| Find in Files engine (library core) | Implemented, not yet wired into the app UI |
 | Linux and macOS builds | Planned |
 
 "Available" means you can use it in the current development build. "Implemented, not yet wired into the app" means the library code exists and is tested, but the interface does not expose it yet. Nothing is claimed to work before it is verified.
@@ -40,4 +42,4 @@ See also the [feature checklist](https://github.com/notepad-plus-plus-plus-plus/
 
 ## Where things stand, honestly
 
-Right now the application opens a single editor window backed by a fast, tested text core. The plan is to make opening a file uneventful — the kind of thing you do a thousand times a day without ever seeing a progress bar — and to keep it uneventful at two bytes or two hundred megabytes. Features appear on this wiki only after they actually work.
+The application is a real editor now: tabs, menus, and most of the everyday Edit and Search commands work against a fast, tested text core. The plan is to keep opening a file uneventful — the kind of thing you do a thousand times a day without ever seeing a progress bar — and to keep it uneventful at two bytes or two hundred megabytes. Features appear on this wiki only after they actually work.
